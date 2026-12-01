@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>주찬울 | Portfolio</title>
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+	<link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900|Noto+Sans+KR:300,400,500,700" rel="stylesheet">
+    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="mobile-menu-open" class="shadow-large">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+    </div>
+    <!-- End #mobile-menu-toggle -->
+    <header>
+        <div id="mobile-menu-close">
+            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+        </div>
+        <ul id="menu" class="shadow">
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#experience">Experience</a>
+            </li>
+            <li>
+                <a href="#education">Education</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+    </header>
+    <!-- End header -->
+
+    <div id="lead">
+        <div id="lead-content">
+            <h1>주찬울</h1>
+            <h2>Web Developer · 한경국립대학교</h2>
+            <a href="#projects" class="btn-rounded-white">프로젝트 보기</a>
+        </div>
+        <!-- End #lead-content -->
+
+        <div id="lead-overlay"></div>
+
+        <div id="lead-down">
+            <span>
+                <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </span>
+        </div>
+        <!-- End #lead-down -->
+    </div>
+    <!-- End #lead -->
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h2 class="heading">About Me</h2>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        안녕하세요, 한경국립대학교에서 웹프로그래밍을 공부하고 있는 주찬울입니다.
+                        이번 학기 동안 HTML, CSS, JavaScript를 바탕으로 Open API 데이터를 불러와 화면에 보여 주는 웹 앱을 만들어 왔습니다.
+                        서울시와 공공데이터포털의 Open API에 카카오 지도를 결합한 매시업(Mashup)을 만들었고,
+                        Netlify에 배포하면서 API 인증키를 Netlify Functions로 숨기는 방법과 웹 앱을 PWA로 바꾸는 방법도 익혔습니다.
+                        이 페이지는 그 결과물을 모아 만든 저의 개인 포트폴리오입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End #about -->
+
+    <div id="experience" class="background-alt">
+        <h2 class="heading">Experience</h2>
+        <div id="experience-timeline">
+            <div data-date="2026년 11월">
+                <h3>서울시 문화행사 알리미</h3>
+                <h4>웹프로그래밍 실습 · 1인 개발</h4>
+                <p>
+                    서울시 문화행사 Open API와 Bootstrap 5로 공연 분야별 행사를 검색하는 반응형 웹 앱을 만들었습니다. Netlify Functions로 인증키를 숨기고, 이후 서비스 워커와 매니페스트를 추가해 PWA로 변환했습니다.
+                </p>
+            </div>
+
+            <div data-date="2026년 11월">
+                <h3>서울시 공공도서관 검색 Mashup</h3>
+                <h4>웹프로그래밍 실습 · 1인 개발</h4>
+                <p>
+                    카카오 지도 API와 서울시 공공도서관 Open API를 결합해 선택한 구의 반경 3km 안 도서관을 마커와 목록으로 보여 주는 앱을 만들었습니다. Bootstrap 반응형 레이아웃과 모바일 홈 화면 아이콘까지 적용했습니다.
+                </p>
+            </div>
+
+            <div data-date="2026년 11월 ~ 12월">
+                <h3>Air Pollution Inquiry Mashup</h3>
+                <h4>웹프로그래밍 실습 · 1인 개발</h4>
+                <p>
+                    에어코리아 Open API로 시도별 실시간 대기오염 정보와 미세먼지 예보통보를 조회하고 지도에 등급 마커로 표시했습니다. 서버리스 함수로 인증키를 보호하는 방식으로 배포했습니다.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- End #experience -->
+
+    <div id="education">
+        <h2 class="heading">Education</h2>
+        <div class="education-block">
+            <h3>한경국립대학교</h3>
+            <span class="education-date">재학 중</span>
+            <h4>Hankyong National University · 웹프로그래밍 (2026학년도 2학기)</h4>
+            <ul>
+                <li>HTML, CSS, JavaScript 기초와 DOM, 이벤트, Web Storage</li>
+                <li>Ajax(fetch)와 Open API, CORS, 프록시 서버, Netlify Functions</li>
+                <li>Bootstrap 5 반응형 레이아웃, Kakao Map 매시업, PWA와 서비스 워커</li>
+            </ul>
+        </div>
+        <!-- End .education-block -->
+    </div>
+    <!-- End #education -->
+
+    <div id="projects" class="background-alt">
+        <h2 class="heading">Projects</h2>
+        <div class="container">
+            <div class="row">
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/project-dust.jpg" alt="Air Pollution Inquiry Mashup 화면" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>Air Pollution Inquiry Mashup</h3>
+                        <p>
+                            에어코리아 Open API로 시도별 실시간 대기오염 정보와 미세먼지 예보통보를 조회해 카카오 지도에 등급 마커로 보여 주는 매시업입니다. Netlify Functions로 인증키를 숨겼습니다.
+                        </p>
+                        <a href="https://dust23-5-2023810076.netlify.app/" target="_blank" rel="noopener">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/project-event.jpg" alt="서울시 문화행사 알리미 화면" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>서울시 문화행사 알리미</h3>
+                        <p>
+                            서울시 문화행사 Open API에서 공연 분야별 행사를 찾아 카드로 보여 주는 Bootstrap 반응형 웹 앱입니다. PWA로 변환해 설치와 오프라인 사용이 가능합니다.
+                        </p>
+                        <a href="https://seoul-event-pwa-2023810076.netlify.app/" target="_blank" rel="noopener">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+
+                <div class="project shadow-large">
+                    <div class="project-image">
+                        <img src="images/project-library.jpg" alt="Kakao Map을 이용한 서울시 공공도서관 검색 Mashup 화면" />
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <h3>Kakao Map을 이용한 서울시 공공도서관 검색 Mashup</h3>
+                        <p>
+                            구를 선택하면 카카오 지도에 반경 3km 원과 공공도서관 마커, 상세 목록을 보여 줍니다. API 키를 Netlify Functions로 숨겼고 모바일 홈 화면에 추가할 수 있습니다.
+                        </p>
+                        <a href="https://library22-5-2023810076.netlify.app/" target="_blank" rel="noopener">View Project</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+            </div>
+        </div>
+    </div>
+    <!-- End #projects -->
+
+    <div id="skills">
+        <h2 class="heading">Skills</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (ES6)</li>
+            <li>Bootstrap 5</li>
+            <li>Open API · fetch</li>
+            <li>Kakao Maps API</li>
+            <li>Netlify</li>
+            <li>Netlify Functions</li>
+            <li>PWA · Service Worker</li>
+            <li>GitHub Pages</li>
+            <li>Git · GitHub</li>
+            <li>VS Code</li>
+        </ul>
+    </div>
+    <!-- End #skills -->
+
+    <div id="contact">
+        <h2>Contact</h2>
+        <p>프로젝트 소스와 학습 기록은 GitHub에서 확인하실 수 있습니다.</p>
+        <a href="https://github.com/ymmmjhtr1" target="_blank" rel="noopener" class="btn-rounded-white"><i class="fa fa-github" aria-hidden="true"></i> GitHub 방문하기</a>
+    </div>
+    <!-- End #contact -->
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-5 copyright">
+                    <p>
+                        Copyright &copy; <span id="current-year">2026</span> 주찬울
+                    </p>
+                </div>
+                <div class="col-sm-2 top">
+                    <span id="to-top">
+                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
+                    </span>
+                </div>
+                <div class="col-sm-5 social">
+                    <ul>
+                        <li>
+                            <a href="https://github.com/ymmmjhtr1" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="js/scripts.min.js"></script>
+</body>
+
+</html>
